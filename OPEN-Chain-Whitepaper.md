@@ -196,13 +196,13 @@ The list of Active Delegates is formed in accordance with participants’ votes.
 Active Delegates have their privileged role for one Epoch which lasts till N blocks are produced. This approach provides each Active delegate with an opportunity to produce a block. Malicious actions can be immediately detected and a delegate that has malicious purposes can be excluded from the systems.
 There is a Time Slot for each Active Delegate to produce a block that should be validated by other Active Delegates. All of them should vote for or against the newly produced block. The block will be added to the chain if the majority of votes received are the votes for. The number of the votes for should be more than (23N + 1). After the decision is taken, there is some time for the network to synchronize.
 
-![timeslot](./img/timeslot.png)
+![timeslot](./img/timeslot.svg)
 
 ## Blockchain
  
 Though it may seem that OPEN Chain has very much in common with other blockchains, there are some essential differences that make it stands out from the row of others. One of the key differences is related to blockchain architecture. Open Chain has two types of blocks: Genesis and Main. And its blocks store such important data as a copy of a transaction list, receipt list and the most recent states.
 
-![blockchain](./img/blockchain.png)
+![blockchain](./img/blockchain.svg)
 
 ### Genesis Block
  
