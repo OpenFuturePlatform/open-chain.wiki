@@ -81,7 +81,7 @@
 - [Get next main block](#get-next-main-block)
 - [Send delegate transaction](#send-delegate-transaction)
 - [Get delegate transaction](#get-delegate-transaction)
-- [Get all of reward transactions](#get-all-of-reward-transactions)
+- [Get all of reward transactions](#get-all-reward-transactions)
 - [Get reward transaction](#get-reward-transaction)
 - [Get all transfer transactions](#get-all-transfer-transactions)
 - [Send transfer transaction](#send-transfer-transaction)
@@ -93,7 +93,7 @@
 - [Get active delegates](#get-active-delegates)
 - [Get delegates view](#get-delegates-view)
 - [Get receipt](#get-receipt)
-- [Get cost of execution/deployment of the contract](#get-cost-of-execution-deployment-of-the-contract)
+- [Get cost of execution/deployment of the contract](#get-cost-of-executiondeployment-of-the-contract)
 
 # Consensus
 
@@ -856,7 +856,7 @@ The RPC is used to call REST-endpoints.
 
 | endpoint | Description | Explorer | Wallet Client |
 |:--------|:----------|:----:|:----:|
-| [/rpc/info](##get-info) | Get basic node information. | + |  |
+| [/rpc/info](#get-info) | Get basic node information. | + |  |
 | [/rpc/info/getVersion](#get-version) | Get a node communication protocol version. | + |  |
 | [/rpc/info/getUptime](#get-uptime) | Get node up time. | + |  |
 | [/rpc/info/getHardwareInfo](#get-hardware-info) | Get node hardware info: CPU and RAM info, total storage size and network interfaces info. | + |  |
@@ -880,7 +880,7 @@ The RPC is used to call REST-endpoints.
 | [/rpc/blocks/main/{hash}/next](#get-next-main-block) | Get the next main block by hash |  | + |
 | [/rpc/transactions/delegate](#send-delegate-transaction) | Send a delegate transaction |  | + |
 | [/rpc/transactions/delegate/{hash}](#get-delegate-transaction) | Get a delegate transaction by hash |  | + |
-| [/rpc/transactions/reward](#get-all-of-reward-transactions) | Get a list of all reward transactions |  | + |
+| [/rpc/transactions/reward](#get-all-reward-transactions) | Get a list of all reward transactions |  | + |
 | [/rpc/transactions/reward/{address}](#get-reward-transaction) | Get a reward transaction by a recipient address |  | + |
 | [/rpc/transactions/transfer](#get-all-transfer-transactions) | Get a list of transfer transactions |  | + |
 | [/rpc/transactions/transfer](#send-transfer-transaction) | Send a transfer transaction |  | + |
@@ -892,7 +892,7 @@ The RPC is used to call REST-endpoints.
 | [/rpc/delegates/active](#get-active-delegates) | Get a list of all active delegates |  | + |
 | [/rpc/delegates/view](#get-delegates-view) | Get a list of all delegates rating |  | + |
 | [/rpc/transactions/{hash}/receipt](#get-receipt) | Get a receipt by hash of the transaction |  | + |
-| [/rpc/contracts/estimation](#get-cost-of-execution-deployment-of-the-contract) | Get a cost of execution/deployment of the contract |  | + |
+| [/rpc/contracts/estimation](#get-cost-of-executiondeployment-of-the-contract) | Get a cost of execution/deployment of the contract |  | + |
 
 These REST-endpoints are used to get current information about the efficiency of the node.
 
@@ -1704,7 +1704,7 @@ MainBlockDto:
 | transactionsCount | Long | Number of transactions in block |
 | epochIndex | Long | Epoch index when a block was created |
 
-## Get all of main blocks
+## Get main block
 
 Get a main block by hash
 
