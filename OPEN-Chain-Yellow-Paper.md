@@ -683,7 +683,7 @@ Each OPEN main block has the transaction Merkle root, states Merkle root and rec
 If an attacker changes any parameter in the transaction of the block, transaction Merkle root will change along with the nodes of the Merkle tree. The active delegate will consider this main block to be invalid.
 
 
-![Merkle Root 2](./img/merkle-root-2.svg "Valid Merkle Root")
+![Merkle Root 2](./img/merkle-root-2.svg "Invalid Merkle Root")
 
 # Network
 
