@@ -188,7 +188,7 @@ While Active Delegates are responsible for validation, other participants of the
 The table below describes the parameters used in the consensus mechanism.
 
 | Name | Value | Description |
-|:------|:------|------:|
+| ----- |:------:| ------:|
 | epochHeight | 21 | Number of main blocks in a single epoch. When this number is reached, it means that the next block should be agenesis one and it will start new a epoch |
 | delegatesCount | 21 | Number of active delegates in one epoch that are to be fetched with s rating order |
 | blockCapacity | 1000 | Maximum amount of transfer transactions to be packed in the main block |
