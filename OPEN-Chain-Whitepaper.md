@@ -1,6 +1,6 @@
 # White Paper
 
-*[white paper.pdf](./pdf/open_chain_white_paper.pdf)*
+*[whitepaper.pdf](./pdf/open_chain_white_paper.pdf)*
 
 **Contents**
 
