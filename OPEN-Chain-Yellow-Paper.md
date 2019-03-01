@@ -1,5 +1,9 @@
 # OPEN Chain Yellow Paper
 
+**[yellow_paper.pdf](./pdf/open_chain_white_paper.pdf)**
+
+**Contents**
+
 [Consensus](#consensus)
 - [Block Production](#block-production)
     - [Genesis Block Production](#genesis-block-production)
