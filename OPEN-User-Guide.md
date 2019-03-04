@@ -191,9 +191,8 @@ Press (1) “DONE” to complete the wallet restoration and download the wallet 
 
 After log in to OPEN Wallet you will see the Wallet dashboard that contains following:
 
-(1) Dashboard menu section
-
-(2) Wallet menu section
+1. Dashboard menu section
+2. Wallet menu section
 
 (3) Delegates menu section
 
