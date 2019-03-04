@@ -123,11 +123,11 @@ On the wallet data page, you can see
 
 Once you reviewed wallet data information press (7) “CONFIRM” to proceed to a wallet file creation.
 
-![Create Password](./img/Create Password.png "Create Password")
+![Create Password](img/create-password.png "Create Password")
 
 At this step, you will be asked to create a password to protect the wallet data file. Enter file password to “Create password” field (1). Press the “show password” button (2) to see the password you’ve entered.
 
-![Create Password Done](./img/Create Password Done.png "Create Password Done")
+![Create Password Done](img/create-password-done.png "Create Password Done")
 
 Press (1) “DONE” to complete the wallet creation and download the wallet data file to your computer.
 
@@ -177,11 +177,11 @@ On the wallet data page, you can see
 
 Once you reviewed wallet data information press (7) “CONFIRM” to proceed to a wallet file creation.
 
-![Create Password](./img/Create Password.png "Create Password")
+![Create Password](img/create-password.png "Create Password")
 
 At this step, you will be asked to create a password to protect the wallet data file. Enter file password to “create password” field (1). Press the “show password” button (2) to see the password you’ve entered.
 
-![Create Password Done](./img/Create Password Done.png "Create Password Done")
+![Create Password Done](img/create-password-done.png "Create Password Done")
 
 Press (1) “DONE” to complete the wallet restoration and download the wallet data file to your computer.
 
@@ -265,7 +265,7 @@ while pushing the button the minimal sum necessary for the contract deploy/contr
 
 Press (6) “CONFIRM” to proceed to transaction confirmation
 
-![Confirm Transaction](./img/Confirm Transaction.png "Confirm Transaction")
+![Confirm Transaction](img/confirm-transaction.png "Confirm Transaction")
 
 Review the transaction information and press (1) “CONFIRM” to confirm the transaction or (2) “CANCEL” to cancel the transaction.
 
@@ -293,13 +293,13 @@ In case transaction failed the following information is displayed in User’s Wa
 
 - Contract Deploy (the field “TO” is empty, the field “DATA” is the byte code of the contract, “FEE” is the sum of money necessary for the deploy)
 
-![Contract Deploy 1](./img/Contract Deploy 1.png "Contract Deploy 1")
+![Contract Deploy 1](img/contract-deploy-1.png "Contract Deploy 1")
 
-![Contract Deploy 2](./img/Contract Deploy 2.png "Contract Deploy 2")
+![Contract Deploy 2](img/contract-deploy-2.png "Contract Deploy 2")
 
 - Contract Execution (the field “TO” - the contract address, “DATA” - the name of contract method, “FEE” - the sum of money necessary for method execution, “AMOUNT” - the internal resources of contract: for example, they can be used for transferring money from the contract code)
 
-![Contract Execution 1](./img/Contract Execution 1.png "Contract Execution 1")
+![Contract Execution 1](img/contract-execution-1.png "Contract Execution 1")
 
 ![Contract Execution 2](./img/Contract Execution 2.png "Contract Execution 2")
 
@@ -341,7 +341,7 @@ After the vote is successfully recalled by system the pop-up window “Recall vo
 
 Go to Becoming a delegate tab to nominate your node for active delegate
 
-![Become Delegate](./img/Become Delegate.png "Become Delegate")
+![Become Delegate](img/become-delegate.png "Become Delegate")
 
 To nominate your node review following information:
 
@@ -353,7 +353,7 @@ To nominate your node review following information:
 
 Press (4) “CONFIRM” to confirm your node delegation for active delegate.
 
-![Become Delegate Confirm](./img/Become Delegate Confirm.png "Become Delegate Confirm")
+![Become Delegate Confirm](img/become-delegate-confirm.png "Become Delegate Confirm")
 
 Review the transaction information and press (1) “CONFIRM” to confirm the transaction or (2) “CANCEL” to cancel the transaction.
 
@@ -379,7 +379,7 @@ Once the transaction is confirmed it will be sent to the OPEN Chain.
 
 To view your votes go to Casted vote tab.
 
-![Casted Vote Tab](./img/Casted Vote Tab.png "Casted Vote Tab")
+![Casted Vote Tab](img/casted-vote-tab.png "Casted Vote Tab")
 
 You can recall previously casted vote by pressing (1) “RECALL” button. 
 
