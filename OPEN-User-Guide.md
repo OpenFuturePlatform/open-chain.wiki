@@ -1,27 +1,27 @@
 # OPEN User Guide
 
 **Contents**
-- [OPEN Chain Explorer]()
-- [OPEN Chain Wallet]()
-  - [OPEN Wallet Start Page]()
-  - [Creating New OPEN Wallet]()
-  - [Login to OPEN Wallet Using Private Key]()
-  - [Restoring OPEN Wallet Using Seed Phrase]()
-  - [Wallet Dashboard]()
-  - [Transactions Table]() 
-  - [Wallet Menu]()
-  - [Creating Transaction]()
-  - [Transaction Types]()
-  - [Delegates Menu]()
-  - [Delegating Node]()
-  - [Voting]()
+- [OPEN Chain Explorer](#open-chain-explorer)
+- [OPEN Chain Wallet](#open-chain-wallet)
+  - [OPEN Wallet Start Page](#open-wallet-start-page)
+  - [Creating New OPEN Wallet](#creating-new-open-wallet)
+  - [Login to OPEN Wallet Using Private Key](#login-to-open-wallet-using-private-key)
+  - [Restoring OPEN Wallet Using Seed Phrase](#restoring-open-wallet-using-seed-phrase)
+  - [Wallet Dashboard](#wallet-dashboard)
+  - [Transactions Table](#transactions-table) 
+  - [Wallet Menu](#wallet-menu)
+  - [Creating Transaction](#creating-transaction)
+  - [Transaction Types](#transaction-types)
+  - [Delegates Menu](#delegates-menu)
+  - [Delegating Node](#delegating-node)
+  - [Voting](#voting)
   
 #OPEN Chain Explorer
 
 OPEN Chain Explorer is a web application that allows viewing OPEN Chain status and statistics. Chain explorer can be found at
 http://explorer.openfuture.io/.
 
-![Explorer Openfuture](img/Explorer Openfuture.png "Explorer Openfuture")
+![Explorer Openfuture](img/explorer-openfuture.png "Explorer Openfuture")
 
 Below you can see the description of each field on Explorer page:
 
@@ -67,11 +67,11 @@ OPEN Chain Wallet is a web application that allows interacting with the OPEN Cha
 
 To access OPEN wallet go to localhost:8080 after running the OPEN node
 
-![OPEN Wallet Start Page](img/OPEN Wallet Start Page.png "OPEN Wallet Start Page")
+![OPEN Wallet Start Page](img/open-wallet-start-page.png "OPEN Wallet Start Page")
 
 Press “ENTER” to go to login options
 
-![Select Type of Login](img/Select Type of Login.png "Select Type of Login")
+![Select Type of Login](img/select-type-of-login.png "Select Type of Login")
 
 Following options available to log in OPEN Wallet:
 
@@ -87,7 +87,7 @@ Following options available to log in OPEN Wallet:
 
 To create a new OPEN Wallet select “CREATE NEW WALLET” option at Start Page
 
-![Generate Seed Phrase](img/Generate Seed Phrase.png "Generate Seed Phrase")
+![Generate Seed Phrase](img/generate-seed-phrase.png "Generate Seed Phrase")
 
 If you are not familiar with the seed phrase conception press (1) “What is Seed Phrase” to read more about it
 
@@ -95,15 +95,15 @@ Press (2) “Read” to read Seed Phrase disclaimer text
 
 Press (3) “Generate” to generate a seed phrase for your wallet
 
-![Seed Phrase Export](img/Seed Phrase Export.png "Seed Phrase Export")
+![Seed Phrase Export](img/seed-phrase-export.png "Seed Phrase Export")
 
 After seed phrase generation you can see your seed phrase (1), copy it to the clipboard (2) or export it to a .txt file to save it on your computer (4). Please read disclaimer text (3) before proceeding to the next step. You are required to press “EXPORT.txt” (4) before confirming the seed phrase, but can not save the file.
 
-![Seed Phrase Confirm](img/Seed Phrase Confirm.png "Seed Phrase Confirm")
+![Seed Phrase Confirm](img/seed-phrase-confirm.png "Seed Phrase Confirm")
 
 Press (1) “CONFIRM” when you have securely stored the seed phase and ready to finish wallet creation. Once you press (1) “CONFIRM” you will be redirected to a wallet data page.
 
-![Wallet Data](img/Wallet Data.png "Wallet Data")
+![Wallet Data](img/wallet-data.png "Wallet Data")
 
 On the wallet data page, you can see
 
@@ -121,43 +121,43 @@ On the wallet data page, you can see
 
 Once you reviewed wallet data information press (7) “CONFIRM” to proceed to a wallet file creation.
 
-![Create Password](img/Create Password.png "Create Password")
+![Create Password](img/create-password.png "Create Password")
 
 At this step, you will be asked to create a password to protect the wallet data file. Enter file password to “Create password” field (1). Press the “show password” button (2) to see the password you’ve entered.
 
-![Create Password Done](img/Create Password Done.png "Create Password Done")
+![Create Password Done](img/create-password-done.png "Create Password Done")
 
 Press (1) “DONE” to complete the wallet creation and download the wallet data file to your computer.
 
-![Wallet Registration Complete](img/Wallet Registration Complete.png "Wallet Registration Complete")
+![Wallet Registration Complete](img/wallet-registration-complete.png "Wallet Registration Complete")
 
 ##Login to OPEN Wallet Using Private Key
 
-![Enter Private Key](img/Enter Private Key.png "Enter Private Key")
+![Enter Private Key](img/enter-private-key.png "Enter Private Key")
 
 To log in to OPEN wallet using a private key enter your wallet’s private key to the “PRIVATE KEY” field (1). Press the “show key” button (2) to see the private key you’ve entered.
 
-![Enter Private Key Confirm](img/Enter Private Key Confirm.png "Enter Private Key Confirm")
+![Enter Private Key Confirm](img/enter-private-key-confirm.png "Enter Private Key Confirm")
 
 Press the “show key” button (1) to see the private key you’ve entered. Press (2) “CONFIRM” to access your wallet’s dashboard.
 
 ##Login to OPEN Wallet Using Wallet Data File
 
-![Upload File](img/Upload File.png "Upload File")
+![Upload File](img/upload-file.png "Upload File")
 
 Press (1) “SELECT FILE” to select the wallet data file path and upload it to the wallet page.
 
-![Upload File Confirm](img/Upload File Confirm.png "Upload File Confirm")
+![Upload File Confirm](img/upload-file-confirm.png "Upload File Confirm")
 
 Enter wallet data file password to “ENTER PASSWORD” field. Press the “show password” button (1) to see the password you’ve entered. Press (2) “CONFIRM” to access your wallet’s dashboard.
 
 ##Restoring OPEN Wallet Using Seed Phrase
 
-![Restore Wallet](img/Restore Wallet.png "Restore Wallet")
+![Restore Wallet](img/restore-wallet.png "Restore Wallet")
 
 Enter your wallet’s seed phrase to restore the wallet in “ENTER SEED PHRASE” field and press (1) “CONFIRM”. Once you press (1) “CONFIRM” you will be redirected to a wallet data page.
 
-![Wallet Data](img/Wallet Data.png "Wallet Data")
+![Wallet Data](img/wallet-data.png "Wallet Data")
 
 On the wallet data page, you can see
 
@@ -175,17 +175,17 @@ On the wallet data page, you can see
 
 Once you reviewed wallet data information press (7) “CONFIRM” to proceed to a wallet file creation.
 
-![Create Password](img/Create Password.png "Create Password")
+![Create Password](img/create-password.png "Create Password")
 
 At this step, you will be asked to create a password to protect the wallet data file. Enter file password to “create password” field (1). Press the “show password” button (2) to see the password you’ve entered.
 
-![Create Password Done](img/Create Password Done.png "Create Password Done")
+![Create Password Done](img/create-password-done.png "Create Password Done")
 
 Press (1) “DONE” to complete the wallet restoration and download the wallet data file to your computer.
 
 ##Wallet Dashboard
 
-![Wallet Dashboard](img/Wallet Dashboard.png "Wallet Dashboard")
+![Wallet Dashboard](img/wallet-dashboard.png "Wallet Dashboard")
 
 After log in to OPEN Wallet you will see the Wallet dashboard that contains following:
 
@@ -217,7 +217,7 @@ After log in to OPEN Wallet you will see the Wallet dashboard that contains foll
 
 ##Transactions Table
 
-![Transactions Table](img/Transactions Table.png "Transactions Table")
+![Transactions Table](img/transactions-table.png "Transactions Table")
 
 (1) Blue-coloured hash - transaction is executed successfully 
 
@@ -229,7 +229,7 @@ After log in to OPEN Wallet you will see the Wallet dashboard that contains foll
 
 ##Wallet Menu
 
-![Wallet Menu](img/Wallet Menu.png "Wallet Menu")
+![Wallet Menu](img/wallet-menu.png "Wallet Menu")
 
 Wallet menu contains the following blocks:
 
@@ -239,7 +239,7 @@ Wallet menu contains the following blocks:
 
 ##Creating Transaction
 
-![Create Transaction](img/Create Transaction.png "Create Transaction")
+![Create Transaction](img/create-transaction.png "Create Transaction")
 
 To create a transaction use “CREATE TRANSACTION” menu where
 
@@ -263,11 +263,11 @@ while pushing the button the minimal sum necessary for the contract deploy/contr
 
 Press (6) “CONFIRM” to proceed to transaction confirmation
 
-![Confirm Transaction](img/Confirm Transaction.png "Confirm Transaction")
+![Confirm Transaction](img/confirm-transaction.png "Confirm Transaction")
 
 Review the transaction information and press (1) “CONFIRM” to confirm the transaction or (2) “CANCEL” to cancel the transaction.
 
-![Transaction Sent](img/Transaction Sent.png "Transaction Sent")
+![Transaction Sent](img/transaction-sent.png "Transaction Sent")
 
 Once the transaction is confirmed it will be sent to the OPEN Chain.
  
@@ -275,35 +275,35 @@ While clicking Confirmation Button (7) User will be able to see the whole transa
 
 In case transaction is executed successfully the following info is displayed in User’s Wallet.
 
-![Transaction Info](img/Transaction Info.png "Transaction Info")
+![Transaction Info](img/transaction-info.png "Transaction Info")
 
 In case transaction failed the following information is displayed in User’s Wallet:
 
-![Transaction Failed](img/Transaction Failed.png "Transaction Failed")
+![Transaction Failed](img/transaction-failed.png "Transaction Failed")
 
 ##Transaction Types
 
 - Money Transferring (in this case the field “DATA” is not used)
 
-![Money Transfering 1](img/Money Transfering 1.png "Money Transfering 1")
+![Money Transfering 1](img/money-transfering-1.png "Money Transfering 1")
 
-![Money Transfering 2](img/Money Transfering 2.png "Money Transfering 2")
+![Money Transfering 2](img/money-transfering-2.png "Money Transfering 2")
 
 - Contract Deploy (the field “TO” is empty, the field “DATA” is the byte code of the contract, “FEE” is the sum of money necessary for the deploy)
 
-![Contract Deploy 1](img/Contract Deploy 1.png "Contract Deploy 1")
+![Contract Deploy 1](img/contract-deploy 1.png "Contract Deploy 1")
 
-![Contract Deploy 2](img/Contract Deploy 2.png "Contract Deploy 2")
+![Contract Deploy 2](img/contract-deploy-2.png "Contract Deploy 2")
 
 - Contract Execution (the field “TO” - the contract address, “DATA” - the name of contract method, “FEE” - the sum of money necessary for method execution, “AMOUNT” - the internal resources of contract: for example, they can be used for transferring money from the contract code)
 
-![Contract Execution 1](img/Contract Execution 1.png "Contract Execution 1")
+![Contract Execution 1](img/contract-execution-1.png "Contract Execution 1")
 
-![Contract Execution 2](img/Contract Execution 2.png "Contract Execution 2")
+![Contract Execution 2](img/contract-execution-2.png "Contract Execution 2")
 
 ##Delegates Menu
 
-![Delegates Menu](img/Delegates Menu.png "Delegates Menu")
+![Delegates Menu](img/delegates-menu.png "Delegates Menu")
 
 In the delegates menu you can find:
 
@@ -321,25 +321,25 @@ In the delegates menu you can find:
 
 On the main screen of Delegate Menu User is able to see the green sign “Your vote” which is reflected in the string with the delegate selected by User. 
 
-![Your Vote](img/Your Vote.png "Your Vote")
+![Your Vote](img/your-vote.png "Your Vote")
 
 The button “Recall” allows User to recall his voice in case he is not sure about his choice on the delegate selected.
 
-![Recall Button](img/Recall Button.png "Recall Button")
+![Recall Button](img/recall-button.png "Recall Button")
 
 After pushing the button “Recall Vote” the pop-up window “Recall Vote” appears on User’s screen with the delegate’s address and amount of fee.
 
-![Recall Vote Screen](img/Recall Vote Screen.png "Recall Vote Screen")
+![Recall Vote Screen](img/recall-vote-screen.png "Recall Vote Screen")
 
 After the vote is successfully recalled by system the pop-up window “Recall vote sent successfully” appears on User’s screen.
 
-![Recall Vote PopUp](img/Recall Vote PopUp.png "Recall Vote PopUp")
+![Recall Vote PopUp](img/recall-vote-popup.png "Recall Vote PopUp")
 
 ##Delegating Node
 
 Go to Becoming a delegate tab to nominate your node for active delegate
 
-![Become Delegate](img/Become Delegate.png "Become Delegate")
+![Become Delegate](img/become-delegate.png "Become Delegate")
 
 To nominate your node review following information:
 
@@ -351,11 +351,11 @@ To nominate your node review following information:
 
 Press (4) “CONFIRM” to confirm your node delegation for active delegate.
 
-![Become Delegate Confirm](img/Become Delegate Confirm.png "Become Delegate Confirm")
+![Become Delegate Confirm](img/become-delegate-confirm.png "Become Delegate Confirm")
 
 Review the transaction information and press (1) “CONFIRM” to confirm the transaction or (2) “CANCEL” to cancel the transaction.
 
-![Transaction Sent](img/Transaction Sent.png "Transaction Sent")
+![Transaction Sent](img/transaction-sent.png "Transaction Sent")
 
 Once the transaction is confirmed it will be sent to the OPEN Chain.
 
@@ -363,25 +363,25 @@ Once the transaction is confirmed it will be sent to the OPEN Chain.
 
 Go to the Vote tab to vote for a node you want to become an active delegate
 
-![Vote Screen](img/Vote Screen.png "Vote Screen")
+![Vote Screen](img/vote-screen.png "Vote Screen")
 
 Enter the node’s network ID to the “DELEGATE KEY” field, review transaction fee (flat fee) and press (3) “CONFIRM” to confirm your vote.
 
-![Vote Confirm](img/Vote Confirm.png "Vote Confirm")
+![Vote Confirm](img/vote-confirm.png "Vote Confirm")
 
 Review the transaction information and press (1) “CONFIRM” to confirm the transaction or (2) “CANCEL” to cancel the transaction.
 
-![Transaction Sent](img/Transaction Sent.png "Transaction Sent")
+![Transaction Sent](img/transaction-sent.png "Transaction Sent")
 
 Once the transaction is confirmed it will be sent to the OPEN Chain.
 
 To view your votes go to Casted vote tab.
 
-![Casted Vote Tab](img/Casted Vote Tab.png "Casted Vote Tab")
+![Casted Vote Tab](img/casted-vote-tab.png "Casted Vote Tab")
 
 You can recall previously casted vote by pressing (1) “RECALL” button. 
 
-![Pending](img/Pending.png "Pending")
+![Pending](img/pending.png "Pending")
 
 For the time of recall transaction confirmation recall button will be changed to “PENDING” and your vote will disappear from this section once it will be confirmed by the OPEN Chain network.
 
