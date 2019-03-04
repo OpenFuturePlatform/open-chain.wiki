@@ -1,6 +1,6 @@
 # White Paper
 
-[``` Download PDF ```](./pdf/open_chain_white_paper.pdf)
+[Download PDF](./pdf/open_chain_white_paper.pdf)
 
 **Contents**
 

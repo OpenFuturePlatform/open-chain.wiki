@@ -1,6 +1,6 @@
 # OPEN User Guide
 
-[``` Download PDF ```](./pdf/open_chain_user_guide.pdf)
+[Download PDF](./pdf/open_chain_user_guide.pdf)
 
 **Contents**
 - [OPEN Chain Explorer](#open-chain-explorer)

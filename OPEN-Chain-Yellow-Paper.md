@@ -1,6 +1,6 @@
 # OPEN Chain Yellow Paper
 
-[``` Download PDF ```](./pdf/open_chain_yellow_paper.pdf)
+[Download PDF](./pdf/open_chain_yellow_paper.pdf)
 
 **Contents**
 
@@ -21,7 +21,7 @@
         - [Contract](#contract)
     - [Receipts](#receipts)
     - [State](#state)
-- [Store Synchronisation](#store-synchronisation)
+- [Store Synchronization](#store-synchronization)
     - [Sync Messages](#sync-messages)
     - [Step of synchronization](#step-of-synchronization)
         - [Init](#init)
@@ -49,7 +49,7 @@
     - [Message header](#message-header)
     - [Message body](#message-body)
 - [Gossip Protocol](#gossip-protocol)
-- [Time Synchronisation](#time-synchronisation)
+- [Time Synchronization](#time-synchronization)
 
 [Smart Contract](#smart-contract)
 - [Creation](#creation)
@@ -58,7 +58,7 @@
 - [Evaluation](#evaluation)
 - [Loading](#loading)
 - [Execution](#execution)
-- [State Synchronisation](#state-synchronisation)
+- [State Synchronization](#state-synchronization)
 
 [Remote Procedure Call](#remote-procedure-call)
 - [Get info](#get-info)
@@ -385,7 +385,7 @@ DelegateState contains:
 - Wallet Address
 - Create Date
 
-## Store Synchronisation
+## Store Synchronization
 
 Store synchronization takes place based on the synchronization mode. There can be two types of synchronization:
 
@@ -733,7 +733,7 @@ The gossip protocol describes an approach to build communication in a peer-to-pe
 ![Gossip Protocol 2](img/gossip-protocol-2.svg "Message Broadcast stage 2")
 
 
-## Time Synchronisation
+## Time Synchronization
 
 For the application to work properly, a correctly synchronized system clock with an accuracy of 100 milliseconds is required.
 When the application is being started, a ClockChecker requests time offset from the NTP servers, with a certain time interval. If the received offset is has valid values, the application runs in a normal mode, otherwise, if this parameter is not synchronized, the application will require to set the correct time. If it is not fulfilled, correct functioning is not guaranteed.
@@ -848,7 +848,7 @@ Step of execution
     - If the contract`s wallet amount is not fully spent, it remains on the contract account.
 
 
-## State Synchronisation
+## State Synchronization
 
 Each contract has an inner state that includes a number of variables, they all are stored in a serialized form in the DB.
 Before the contract is executed, its state is loaded from the DB and pushed into the instance.
