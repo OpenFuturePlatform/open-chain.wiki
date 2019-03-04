@@ -1,5 +1,7 @@
 # OPEN User Guide
 
+[``` Download PDF ```](./pdf/open_chain_user_guide.pdf)
+
 **Contents**
 - [OPEN Chain Explorer]()
 - [OPEN Chain Wallet]()
