@@ -1,6 +1,6 @@
 # OPEN Chain Yellow Paper
 
-**[yellow_paper.pdf](./pdf/open_chain_white_paper.pdf)**
+[``` Download PDF ```](./pdf/open_chain_yellow_paper.pdf)
 
 **Contents**
 
