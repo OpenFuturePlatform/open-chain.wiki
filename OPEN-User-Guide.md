@@ -1,6 +1,6 @@
 # OPEN User Guide
 
-**[user guide.pdf](./pdf/open_chain_user_guide.pdf)**
+**[user_guide.pdf](./pdf/open_chain_user_guide.pdf)**
 
 **Contents**
 - [OPEN Chain Explorer](#open-chain-explorer)
