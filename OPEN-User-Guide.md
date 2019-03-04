@@ -1,8 +1,11 @@
 # OPEN User Guide
 
-[Download PDF](./pdf/open_chain_user_guide.pdf)
+### [Download PDF](./pdf/open_chain_user_guide.pdf)
 
-**Contents**
+***
+
+## TOC
+
 - [OPEN Chain Explorer](#open-chain-explorer)
 - [OPEN Chain Wallet](#open-chain-wallet)
   - [OPEN Wallet Start Page](#open-wallet-start-page)

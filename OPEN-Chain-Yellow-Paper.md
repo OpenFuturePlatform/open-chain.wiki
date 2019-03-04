@@ -1,8 +1,10 @@
 # OPEN Chain Yellow Paper
 
-[Download PDF](./pdf/open_chain_yellow_paper.pdf)
+### [Download PDF](./pdf/open_chain_yellow_paper.pdf)
 
-**Contents**
+***
+
+## TOC
 
 [Consensus](#consensus)
 - [Block Production](#block-production)
