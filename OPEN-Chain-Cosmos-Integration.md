@@ -14,7 +14,7 @@ Tendermint consists of two chief technical components: a blockchain consensus en
 
 
 # What is IBC?
-The Inter-Blockchain Communication (IBC) protocol is a core feature of the Cosmos ecosystem, developed to facilitate communication, data transfer, and interoperability between independent blockchains.
+The Inter-Blockchain Communication (IBC) protocol is a core feature of the Cosmos ecosystem, developed to facilitate communication, data transfer, and interoperability between independent blockchains. It is a general purpose message passing protocol, which means that any form of data can be sent and received using IBC.
 
 ![ibcoverview](https://github.com/OpenFuturePlatform/open-chain/assets/14329104/b592850a-44c2-4ade-85a6-695497a843b5)
 <figcaption>Fig.3 - IBC Overview</figcaption>
@@ -34,6 +34,8 @@ The following diagram shows how IBC works at a high level:
 
 
 ## Open Chain Cosmos Integration Status
+OPEN Chain is building on top of the Tendermint to enable Inter-Blockchain Communication (IBC) across chains.
+
 ### Architecture
 ![hubConnectionsCosmos](https://github.com/OpenFuturePlatform/open-chain/assets/14329104/ada6df08-00a1-4bf9-92f9-9a1eecdf3c42)
 
