@@ -34,6 +34,10 @@ The following diagram shows how IBC works at a high level:
 
 
 ## Open Chain Cosmos Integration Status
+### Architecture
+![hubConnectionsCosmos](https://github.com/OpenFuturePlatform/open-chain/assets/14329104/ada6df08-00a1-4bf9-92f9-9a1eecdf3c42)
+
+### Integration commands
 1. Generate Tendermint proto in Open Chain
    ``` 
    ./gradlew clean build 
